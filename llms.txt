@@ -4,7 +4,7 @@
 
 Serenity lets you pick one of ten moods, get a journaling prompt, then write or speak your entry. It shows insights, streaks, a mood trends chart and a mood calendar built from your entries, can lock the app with Face ID or Touch ID, and has an optional crisis-detection aid that is off until you turn it on. Your journal is stored only on your iPhone: no account, no cloud sync. In Serenity Pro, AI prompts and reflections send your mood and short excerpts through a relay to Groq; the free version uses a built-in library. Serenity is a journaling tool, not medical care.
 
-Free to download for iPhone (iOS 18.0 or later, 45 languages) with ads. Serenity Pro removes ads and free limits and adds AI: weekly, monthly or yearly subscription, or a one-time lifetime purchase.
+Free to download for iPhone (iOS 18.0 or later, 45 languages) with ads. The free version includes 3 full journal entries in total (not per day), 3 voice recordings of up to 2 minutes, 3 quick notes and 3 built-in prompts a day; quick mood check-ins and the gratitude list are unlimited. Serenity Pro removes ads and free limits and adds AI: weekly, monthly or yearly subscription, or a one-time lifetime purchase.
 
 ## Pages
 - [Home](https://serenityjournalapp.com/)

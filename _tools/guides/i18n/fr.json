@@ -1,0 +1,81 @@
+{
+  "ui": {
+    "skip": "Aller au contenu principal",
+    "updated": "Mis à jour le",
+    "date": "13 décembre 2026",
+    "cta_h2": "Une façon plus calme de <em>prendre de vos nouvelles.</em>",
+    "cta_lede": "Serenity est un journal d'humeur pour iPhone : notez votre humeur en quelques secondes, écrivez à partir d'une suggestion et repérez vos tendances. Sans compte. Téléchargement gratuit.",
+    "download": "Télécharger dans l'App Store",
+    "more_guides": "Autres guides",
+    "read_guide": "Lire le guide",
+    "crumb_guides": "Guides",
+    "crumb_aria": "Fil d'Ariane",
+    "langs_label": "Aussi en",
+    "langs_aria": "Langues",
+    "nav": "Guides",
+    "og_alt": "Serenity: AI Mood Journal, un journal d'humeur avec IA pour iPhone",
+    "safety": "Serenity est un outil d'écriture, pas un soin médical, et ne remplace pas l'aide d'un professionnel. Si vous êtes en danger, contactez les services d'urgence de votre pays."
+  },
+  "chrome": {
+    "Features": "Fonctionnalités",
+    "Guides": "Guides",
+    "Privacy": "Confidentialité",
+    "Terms": "Conditions",
+    "Support": "Assistance",
+    "Toggle menu": "Afficher ou masquer le menu",
+    "Main": "Navigation principale",
+    "AI mood journal for iPhone. Your journal stays on your device.": "Journal d'humeur avec IA pour iPhone. Votre journal reste sur votre appareil.",
+    "Product": "Produit",
+    "Download on the App Store": "Télécharger dans l'App Store",
+    "Legal": "Mentions légales",
+    "Privacy Policy": "Politique de confidentialité",
+    "Terms of Use": "Conditions d'utilisation",
+    "Support & FAQ": "Assistance et FAQ",
+    "More apps by Visto Apps": "Autres apps de Visto Apps",
+    "© 2026 Visto Apps, the brand of Darius Cirjan": "© 2026 Visto Apps, la marque de Darius Cirjan",
+    "Made by Visto Apps": "Conçu par Visto Apps"
+  },
+  "index": {
+    "title": "Guides Serenity : humeur et journal intime",
+    "desc": "Guides pas à pas : suivi de l'humeur sur iPhone, État d’esprit dans Santé, tenir un journal intime, un journal de gratitude et un journal privé.",
+    "h1": "Guides sur l'humeur et le journal intime",
+    "lede": "Des réponses simples, pas à pas, aux questions les plus recherchées sur l'humeur et le journal intime. Chaque guide commence par ce que votre iPhone sait déjà faire gratuitement, puis montre comment le faire avec Serenity."
+  },
+  "guides": {
+    "mood-tracker-iphone": {
+      "slug": "suivi-humeur-iphone",
+      "title": "Suivi de l'humeur sur iPhone : méthode et application",
+      "desc": "Le suivi de l'humeur sur iPhone, gratuit avec État d’esprit dans Santé ou avec une application de suivi d'humeur, et comment repérer vos tendances.",
+      "h1": "Comment faire le suivi de votre humeur sur iPhone",
+      "card": "La méthode gratuite dans l'app Santé, un point quotidien plus rapide et comment lire vos tendances."
+    },
+    "state-of-mind-iphone": {
+      "slug": "etat-d-esprit-iphone",
+      "title": "État d’esprit sur iPhone : noter, modifier, désactiver",
+      "desc": "Notez votre état d'esprit sur iPhone dans l'app Santé ou sur Apple Watch, gérez ou désactivez les rappels, modifiez ou supprimez une entrée.",
+      "h1": "Comment utiliser État d’esprit sur iPhone",
+      "card": "Noter une émotion ou l'humeur du jour dans Santé, changer les rappels et supprimer une entrée."
+    },
+    "how-to-start-a-journal": {
+      "slug": "tenir-un-journal-intime",
+      "title": "Comment tenir un journal intime (et s'y tenir)",
+      "desc": "Comment tenir un journal intime quand on débute : papier ou téléphone, une première page écrite, des entrées courtes et une habitude qui dure.",
+      "h1": "Comment tenir un journal intime et s'y tenir",
+      "card": "Papier ou téléphone, une première entrée en cinq minutes et une habitude qui passe le cap de la deuxième semaine."
+    },
+    "gratitude-journal": {
+      "slug": "journal-de-gratitude",
+      "title": "Journal de gratitude : comment le tenir, avec exemples",
+      "desc": "Tenir un journal de gratitude concret : quoi écrire, à quelle fréquence, un exemple, des questions pour les jours sans idée et l'app sur iPhone.",
+      "h1": "Comment tenir un journal de gratitude",
+      "card": "Quoi écrire, à quelle fréquence, et des questions pour les jours où rien ne vient."
+    },
+    "private-journal-iphone": {
+      "slug": "journal-intime-iphone",
+      "title": "Journal intime sur iPhone : verrouillé et privé",
+      "desc": "Un journal intime sur iPhone protégé : verrouillez l'app Journal d'Apple avec un code, une app de journal avec Face ID, et sachez où sont vos entrées.",
+      "h1": "Comment garder un journal intime privé sur iPhone",
+      "card": "Verrouillez votre journal avec Face ID et sachez où vos entrées sont vraiment stockées."
+    }
+  }
+}

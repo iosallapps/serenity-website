@@ -1,0 +1,81 @@
+{
+  "ui": {
+    "skip": "Saltar al contenido principal",
+    "updated": "Actualizado",
+    "date": "13 de diciembre de 2026",
+    "cta_h2": "Una forma más serena de <em>saber cómo estás.</em>",
+    "cta_lede": "Serenity es un diario de estado de ánimo para iPhone: registra tu ánimo en segundos, escribe a partir de una sugerencia y descubre tus patrones. Sin cuenta. Descarga gratis.",
+    "download": "Descargar en el App Store",
+    "more_guides": "Más guías",
+    "read_guide": "Leer la guía",
+    "crumb_guides": "Guías",
+    "crumb_aria": "Ruta de navegación",
+    "langs_label": "También en",
+    "langs_aria": "Idiomas",
+    "nav": "Guías",
+    "og_alt": "Serenity: AI Mood Journal, un diario de estado de ánimo con IA para iPhone",
+    "safety": "Serenity es una herramienta para escribir un diario, no es atención médica ni sustituye la ayuda profesional. Si estás en peligro, contacta con los servicios de emergencia de tu zona."
+  },
+  "chrome": {
+    "Features": "Funciones",
+    "Guides": "Guías",
+    "Privacy": "Privacidad",
+    "Terms": "Términos",
+    "Support": "Soporte",
+    "Toggle menu": "Abrir o cerrar el menú",
+    "Main": "Principal",
+    "AI mood journal for iPhone. Your journal stays on your device.": "Diario de estado de ánimo con IA para iPhone. Tu diario se queda en tu dispositivo.",
+    "Product": "Producto",
+    "Download on the App Store": "Descargar en el App Store",
+    "Legal": "Legal",
+    "Privacy Policy": "Política de privacidad",
+    "Terms of Use": "Condiciones de uso",
+    "Support & FAQ": "Soporte y preguntas frecuentes",
+    "More apps by Visto Apps": "Más apps de Visto Apps",
+    "© 2026 Visto Apps, the brand of Darius Cirjan": "© 2026 Visto Apps, la marca de Darius Cirjan",
+    "Made by Visto Apps": "Hecho por Visto Apps"
+  },
+  "index": {
+    "title": "Guías de Serenity: estado de ánimo y diario",
+    "desc": "Guías paso a paso: registro de estado de ánimo en iPhone, Estado de ánimo en Salud, preguntas para journaling, cómo llevar un diario y diario de gratitud.",
+    "h1": "Guías de estado de ánimo y diario",
+    "lede": "Respuestas claras, paso a paso, a las dudas sobre el estado de ánimo y el diario que más se buscan. Cada guía empieza por lo que tu iPhone ya hace gratis y después muestra cómo lo hace Serenity."
+  },
+  "guides": {
+    "mood-tracker-iphone": {
+      "slug": "registro-estado-de-animo-iphone",
+      "title": "Registro de estado de ánimo en iPhone, paso a paso",
+      "desc": "Haz un registro de estado de ánimo gratis en iPhone con la app Salud o con una app de diario emocional, y descubre los patrones de tu ánimo con el tiempo.",
+      "h1": "Cómo llevar un registro de estado de ánimo en iPhone",
+      "card": "La forma gratis en la app Salud, un registro diario más rápido y cómo leer tus patrones."
+    },
+    "state-of-mind-iphone": {
+      "slug": "estado-de-animo-iphone",
+      "title": "Estado de ánimo en iPhone: registrar, editar, desactivar",
+      "desc": "Registra tu estado de ánimo en iPhone con la app Salud, activa o desactiva sus recordatorios, edita o elimina un registro y mira su evolución.",
+      "h1": "Estado de ánimo en iPhone: cómo registrarlo, editarlo y desactivarlo",
+      "card": "Registra una emoción o tu estado de ánimo del día en Salud, cambia los recordatorios y borra lo que registraste."
+    },
+    "journaling-prompts": {
+      "slug": "preguntas-para-journaling",
+      "title": "Preguntas para journaling y autorreflexión",
+      "desc": "Preguntas para journaling para conocerte, empezar desde cero o los días difíciles, según cómo te sientes, con ideas para tu diario en la mañana.",
+      "h1": "Preguntas para journaling y autorreflexión",
+      "card": "Preguntas sobre las que escribir, agrupadas según cómo te sientes hoy, y cómo usarlas."
+    },
+    "how-to-start-a-journal": {
+      "slug": "como-llevar-un-diario",
+      "title": "Cómo llevar un diario personal y no dejarlo",
+      "desc": "Cómo llevar un diario si estás empezando: elige formato, escribe tu primera entrada, hazla corta y crea un hábito, también para un diario de emociones.",
+      "h1": "Cómo llevar un diario y no dejarlo",
+      "card": "Papel o móvil, una primera entrada en cinco minutos y un hábito que sobrevive a la segunda semana."
+    },
+    "gratitude-journal": {
+      "slug": "diario-de-gratitud",
+      "title": "Diario de gratitud: cómo empezarlo, con preguntas",
+      "desc": "Cómo llevar un diario de gratitud concreto: qué escribir, cada cuánto, preguntas y un ejemplo para cuando no se te ocurre nada, y cómo hacerlo en iPhone.",
+      "h1": "Cómo empezar un diario de gratitud",
+      "card": "Qué escribir, cada cuánto y preguntas para los días en que no se te ocurre nada."
+    }
+  }
+}

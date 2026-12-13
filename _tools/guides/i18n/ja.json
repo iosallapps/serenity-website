@@ -1,0 +1,81 @@
+{
+  "ui": {
+    "skip": "メインコンテンツへスキップ",
+    "updated": "更新日",
+    "date": "2026年12月13日",
+    "cta_h2": "自分の心と、<em>もっと穏やかに向き合う。</em>",
+    "cta_lede": "Serenityは、iPhoneのための気分日記アプリです。数秒で気分を記録し、質問をヒントに書いて、自分のパターンを知ることができます。アカウント不要。ダウンロード無料。",
+    "download": "App Storeからダウンロード",
+    "more_guides": "ほかのガイド",
+    "read_guide": "ガイドを読む",
+    "crumb_guides": "ガイド",
+    "crumb_aria": "パンくずリスト",
+    "langs_label": "ほかの言語",
+    "langs_aria": "言語",
+    "nav": "ガイド",
+    "og_alt": "Serenity: AI Mood Journal、iPhone用のAI気分日記アプリ",
+    "safety": "Serenityはジャーナルを書くためのツールです。医療ではなく、専門家による支援の代わりにもなりません。身の危険がある場合は、お住まいの地域の緊急通報先に連絡してください。"
+  },
+  "chrome": {
+    "Features": "機能",
+    "Guides": "ガイド",
+    "Privacy": "プライバシー",
+    "Terms": "利用規約",
+    "Support": "サポート",
+    "Toggle menu": "メニューを開閉",
+    "Main": "メイン",
+    "AI mood journal for iPhone. Your journal stays on your device.": "iPhone用のAI気分日記。日記はあなたのデバイスの中に保存されます。",
+    "Product": "製品",
+    "Download on the App Store": "App Storeからダウンロード",
+    "Legal": "法的情報",
+    "Privacy Policy": "プライバシーポリシー",
+    "Terms of Use": "利用規約",
+    "Support & FAQ": "サポートとよくある質問",
+    "More apps by Visto Apps": "Visto Appsのほかのアプリ",
+    "© 2026 Visto Apps, the brand of Darius Cirjan": "© 2026 Visto Apps（Darius Cirjanのブランド）",
+    "Made by Visto Apps": "制作：Visto Apps"
+  },
+  "index": {
+    "title": "Serenityガイド：気分の記録とジャーナリング",
+    "desc": "iPhoneで気分を記録する方法、ヘルスケアの「心の状態」、ジャーナリングの質問、日記の書き方、感謝日記の書き方を、手順を追って解説します。",
+    "h1": "気分とジャーナリングのガイド",
+    "lede": "気分とジャーナリングについて、よく検索される疑問に、手順を追ってわかりやすく答えます。どのガイドも、まずiPhoneで無料でできることから始め、次にSerenityでの方法を紹介します。"
+  },
+  "guides": {
+    "mood-tracker-iphone": {
+      "slug": "kibun-kiroku-iphone",
+      "title": "気分を記録するアプリ：iPhoneで気分を記録する方法",
+      "desc": "iPhoneの「ヘルスケア」で無料で気分を記録する方法と、気分を記録するアプリ（ムードトラッカー）で気分のパターンを見る方法を解説します。",
+      "h1": "iPhoneで気分を記録する方法：無料の機能と気分を記録するアプリ",
+      "card": "「ヘルスケア」アプリで無料で記録する方法と、手軽な毎日のチェックイン、パターンの読み方を紹介します。"
+    },
+    "state-of-mind-iphone": {
+      "slug": "iphone-kokoro-no-jotai",
+      "title": "iPhoneの心の状態：記録、編集、削除、通知オフ",
+      "desc": "iPhoneのヘルスケアで心の状態を記録する方法、リマインダーの設定と通知オフ、記録の編集と削除、気分の推移の見方を解説します。",
+      "h1": "iPhoneの心の状態：記録、編集、削除、通知オフの方法",
+      "card": "「ヘルスケア」で感情や1日の気分を記録し、リマインダーを変えて、記録を削除する方法です。"
+    },
+    "journaling-prompts": {
+      "slug": "journaling-shitsumon",
+      "title": "ジャーナリングの質問リスト：自分と向き合う質問集",
+      "desc": "自分と向き合うためのジャーナリングの質問を、初心者向け、つらい日向けなど気分ごとにまとめた質問リストです。質問を数行の文章にするコツも紹介します。",
+      "h1": "自分と向き合うジャーナリングの質問",
+      "card": "今日の気分ごとにまとめた、書くための質問とその使い方です。"
+    },
+    "how-to-start-a-journal": {
+      "slug": "nikki-kakikata",
+      "title": "日記の書き方：大人が続けられる始め方",
+      "desc": "大人の日記の書き方を初心者向けに解説します。形式の選び方、最初の1回、短く書くコツ、書くことがない日のアイデア、毎日続ける習慣づくりまで。",
+      "h1": "日記の書き方と続け方",
+      "card": "紙かスマホか、5分で書く最初の日記、2週目を越えて続く習慣をまとめました。"
+    },
+    "gratitude-journal": {
+      "slug": "kansha-nikki",
+      "title": "感謝日記の書き方：始め方と質問の例",
+      "desc": "感謝日記とは何か、具体的な書き方、書く頻度、何も浮かばない日の質問、iPhoneでの続け方を解説します。",
+      "h1": "感謝日記の書き方",
+      "card": "何を書くか、どのくらいの頻度で書くか、何も浮かばない日の質問をまとめました。"
+    }
+  }
+}

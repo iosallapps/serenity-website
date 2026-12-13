@@ -1,0 +1,81 @@
+{
+  "ui": {
+    "skip": "Zum Hauptinhalt springen",
+    "updated": "Aktualisiert",
+    "date": "13. Dezember 2026",
+    "cta_h2": "Ein ruhiger Weg, <em>in dich hineinzuhören.</em>",
+    "cta_lede": "Serenity ist ein Stimmungstagebuch fürs iPhone: Halte deine Stimmung in Sekunden fest, schreib mit einer Anregung und erkenne deine Muster. Ohne Konto. Kostenlos laden.",
+    "download": "Laden im App Store",
+    "more_guides": "Weitere Ratgeber",
+    "read_guide": "Zum Ratgeber",
+    "crumb_guides": "Ratgeber",
+    "crumb_aria": "Brotkrümelnavigation",
+    "langs_label": "Auch auf",
+    "langs_aria": "Sprachen",
+    "nav": "Ratgeber",
+    "og_alt": "Serenity: AI Mood Journal, ein KI-Stimmungstagebuch fürs iPhone",
+    "safety": "Serenity ist ein Werkzeug zum Tagebuchschreiben, keine medizinische Versorgung und kein Ersatz für professionelle Hilfe. Wenn du in Gefahr bist, wende dich an den örtlichen Notruf."
+  },
+  "chrome": {
+    "Features": "Funktionen",
+    "Guides": "Ratgeber",
+    "Privacy": "Datenschutz",
+    "Terms": "Bedingungen",
+    "Support": "Hilfe",
+    "Toggle menu": "Menü ein- oder ausblenden",
+    "Main": "Hauptnavigation",
+    "AI mood journal for iPhone. Your journal stays on your device.": "KI-Stimmungstagebuch fürs iPhone. Dein Tagebuch bleibt auf deinem Gerät.",
+    "Product": "Produkt",
+    "Download on the App Store": "Laden im App Store",
+    "Legal": "Rechtliches",
+    "Privacy Policy": "Datenschutzerklärung",
+    "Terms of Use": "Nutzungsbedingungen",
+    "Support & FAQ": "Hilfe & FAQ",
+    "More apps by Visto Apps": "Weitere Apps von Visto Apps",
+    "© 2026 Visto Apps, the brand of Darius Cirjan": "© 2026 Visto Apps, die Marke von Darius Cirjan",
+    "Made by Visto Apps": "Gemacht von Visto Apps"
+  },
+  "index": {
+    "title": "Serenity Ratgeber: Stimmung und Tagebuch",
+    "desc": "Schritt für Schritt: Stimmungstagebuch am iPhone, Gemüt in der Health-App, Journaling-Fragen, Tagebuch schreiben und ein Dankbarkeitstagebuch.",
+    "h1": "Ratgeber zu Stimmung und Tagebuch",
+    "lede": "Klare Antworten, Schritt für Schritt, auf die Fragen zu Stimmung und Tagebuch, die am häufigsten gesucht werden. Jeder Ratgeber zeigt zuerst, was dein iPhone schon kostenlos kann, und dann, wie es mit Serenity geht."
+  },
+  "guides": {
+    "mood-tracker-iphone": {
+      "slug": "stimmungstagebuch-iphone",
+      "title": "Stimmungstagebuch am iPhone: Stimmung tracken",
+      "desc": "Ein Stimmungstagebuch am iPhone: kostenlos mit Gemüt in der Health-App oder mit einem Stimmungstracker. So trackst du deine Stimmung und erkennst Muster.",
+      "h1": "Ein Stimmungstagebuch am iPhone führen",
+      "card": "Der kostenlose Weg in der Health-App, ein schneller täglicher Check-in und wie du deine Muster liest."
+    },
+    "state-of-mind-iphone": {
+      "slug": "gemuetszustand-iphone",
+      "title": "Gemütszustand am iPhone: erfassen, löschen, ausschalten",
+      "desc": "Deinen Gemütszustand am iPhone in der Health-App erfassen, Erinnerungen einstellen oder ausschalten, Einträge bearbeiten oder löschen und Verläufe sehen.",
+      "h1": "Den Gemütszustand am iPhone erfassen",
+      "card": "Eine Emotion oder deine Tagesstimmung in Health erfassen, Erinnerungen ändern und Einträge löschen."
+    },
+    "journaling-prompts": {
+      "slug": "journaling-fragen",
+      "title": "Journaling-Fragen zur Selbstreflexion",
+      "desc": "Journaling-Fragen zur Selbstreflexion, für Anfänger und schwere Tage, nach Stimmung sortiert, dazu Fragen für jeden Tag, morgens oder abends.",
+      "h1": "Journaling-Fragen zur Selbstreflexion",
+      "card": "Fragen zum Schreiben, sortiert nach deiner heutigen Stimmung, und wie du sie nutzt."
+    },
+    "how-to-start-a-journal": {
+      "slug": "tagebuch-schreiben",
+      "title": "Tagebuch schreiben: Journaling für Anfänger",
+      "desc": "Tagebuch schreiben für Anfänger: Papier oder Handy wählen, den ersten Eintrag schreiben, kurz bleiben und eine Gewohnheit aufbauen, die länger hält.",
+      "h1": "Tagebuch schreiben und dranbleiben",
+      "card": "Papier oder Handy, ein erster Eintrag in fünf Minuten und eine Gewohnheit, die Woche zwei übersteht."
+    },
+    "gratitude-journal": {
+      "slug": "dankbarkeitstagebuch",
+      "title": "Dankbarkeitstagebuch: Fragen, Beispiele, Tipps",
+      "desc": "Ein Dankbarkeitstagebuch, das konkret bleibt: was du schreibst, wie oft, Fragen und Beispiele für Tage ohne Ideen und der Weg per App auf dem iPhone.",
+      "h1": "Ein Dankbarkeitstagebuch beginnen",
+      "card": "Was du schreibst, wie oft, und Fragen für Tage, an denen dir nichts einfällt."
+    }
+  }
+}

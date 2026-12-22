@@ -26,7 +26,7 @@ SRC = ROOT / "_tools" / "guides"
 BASE = "https://serenityjournalapp.com"
 APP_ID = "6761684674"
 STORE = f"https://apps.apple.com/app/id{APP_ID}"
-CSS_V = "20261221a"
+CSS_V = "20261222a"
 JS_V = "20261116s"
 LASTMOD = "2026-12-13"
 ORG_ID = "https://vistoapps.com/#org"
@@ -349,8 +349,6 @@ def render(lang, title, desc, url, alts, graph, crumbs, article, og_type, footer
     <link rel="apple-touch-icon" href="/apple-touch-icon.png">
     <meta name="theme-color" content="#2e2260" data-scrolled="#0b0a22">
     <meta name="apple-mobile-web-app-title" content="Serenity">
-    <link rel="preload" href="/assets/fonts/instrument-serif.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="/styles.css?v={CSS_V}">
     <script type="application/ld+json">{ld}</script>
 </head>
